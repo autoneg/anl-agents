@@ -13,7 +13,7 @@ classifiers = [
     "Programming Language :: Python :: Implementation :: CPython",
 ]
 dependencies = [
-    "negmas>=0.17.0",
+    "negmas>=0.19.1",
     "anl>=0.1.13",
     "anl2025>=0.1.7",
     "tensorflow",
